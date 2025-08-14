@@ -1,18 +1,17 @@
-package com.paras.FirstProject;
+package com.paras.FirstProject.configuration;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Contact;
 import io.swagger.v3.oas.models.info.Info;
 import io.swagger.v3.oas.models.servers.Server;
 import io.swagger.v3.oas.models.tags.Tag;
-import org.springframework.beans.factory.annotation.Configurable;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
 import java.util.Arrays;
 
 @Configuration
-public class Config {
+public class SwaggerConfig {
 //
     @Bean
     public OpenAPI openAPI()
@@ -28,6 +27,6 @@ public class Config {
                         .summary("Crud operation using spring boot and mongodb ")
                         .version("3.5"))
                 .servers(Arrays.asList(new Server().url("http://localhost:8081/Student").description("live server"),new Server().url("http://localhost:8082/Student").description("local server")))
-                .tags(Arrays.asList(new Tag().name("students").description("student API")));
+                .tags(Arrays.asList(new Tag().name("students").description("student API"),new Tag().name("Users").description("UsersAPI")));
     }
 }

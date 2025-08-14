@@ -64,3 +64,9 @@ public class Student {
         this.marks = marks;
     }
 }
+//{
+//        "name": "dhruv",
+//        "phoneNo": 986845,
+//        "age": 21,
+//        "marks": 98
+//        }

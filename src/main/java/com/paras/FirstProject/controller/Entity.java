@@ -67,3 +67,10 @@ public class Entity
     }
 
 }
+
+//{
+//        "name": "dhruv",
+//        "phoneNo": 986845,
+//        "age": 21,
+//        "marks": 98
+//        }
